@@ -74,4 +74,4 @@ No package manager, no bundler, no server-side code.
 
 ## License
 
-No license file is included yet — add one before publishing if you intend others to reuse it. Note that the example image and the depth model carry their own upstream licenses.
+[MIT](LICENSE) — free to use, modify, and distribute, including commercially. Note that the bundled example image, the Three.js / Transformers.js libraries, and the Depth Anything V2 model each carry their own upstream licenses.
