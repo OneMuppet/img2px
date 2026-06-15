@@ -1,0 +1,9 @@
+# Local Claude Code session state — not for publishing
+.claude/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Lock files / local runtime state
+*.lock
